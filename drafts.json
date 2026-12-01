@@ -1,0 +1,56 @@
+[
+  {
+    "id": "pol_1796124697073",
+    "title": "क्या बदलने वाला है? चुनाव 2019: असभ्य संवाद, घटिया राजनीति - #shorts",
+    "script": "क्या आपने ध्यान दिया कि \"चुनाव 2019: असभ्य संवाद, घटिया राजनीति - orfonline.org\" पर इस समय सबसे बड़ी बहस क्यों छिड़ी हुई है? ऊपर से यह खबर जितनी सीधी दिखती है, इसके पीछे की राजनीति उतनी ही गहरी है। पहला बड़ा कारण यह है कि आने वाले चुनावी और नीतिगत समीकरणों पर इसका सीधा असर पड़ने वाला है। दूसरा पहलू यह है कि आम जनता और युवाओं के सामने अब असली सवाल सिर्फ बयानों का नहीं, बल्कि ज़मीनी नतीजों का है। तीसरा और सबसे निर्णायक मोड़ यह है कि विपक्ष और सत्ता पक्ष दोनों इसे अपने पक्ष में मोड़ने की तैयारी में हैं। आपकी इस पूरे मामले पर क्या राय है? कमेंट में जरूर लिखें।",
+    "description": "क्या बदलने वाला है? चुनाव 2019: असभ्य संवाद, घटिया राजनीति -\n\n#राजनीति #भारतीयराजनीति #shorts #hindishorts #news",
+    "tags": [
+      "राजनीति",
+      "भारतीय राजनीति",
+      "हिंदी शॉर्ट्स",
+      "shorts",
+      "news"
+    ],
+    "keywords": [
+      "राजनीति",
+      "भारत",
+      "विश्लेषण",
+      "नीति",
+      "shorts"
+    ],
+    "thumbnailText": "बदलने चुनाव 2019?",
+    "visualPrompt": "Premium 9:16 vertical Indian political YouTube Shorts visual for headline \"क्या बदलने वाला है? चुनाव 2019: असभ्य संवाद, घटिया राजनीति -\" (context: \"चुनाव 2019: असभ्य संवाद, घटिया राजनीति - orfonline.org\"). Features an Indian political strategist standing before illuminated Parliament pillars and press cameras at twilight, vibrant saffron, gold, and electric navy broadcast studio glow. Clean composition with clear framing. Strictly NO text, NO letters, NO words, NO numbers, NO watermarks, NO channel logos.",
+    "musicMood": "energetic",
+    "topic": "चुनाव 2019: असभ्य संवाद, घटिया राजनीति - orfonline.org",
+    "audioUrl": "/media/audio/pol_1796124697073.mp3",
+    "videoUrl": "/media/videos/pol_1796124697073.mp4",
+    "thumbnailUrl": "/media/thumbnails/pol_1796124697073.jpg",
+    "audioPath": "C:\\Users\\kaush\\Downloads\\political-shorts-bot-render-free-ready-final\\political-shorts-bot\\output\\audio\\pol_1796124697073.mp3",
+    "videoPath": "C:\\Users\\kaush\\Downloads\\political-shorts-bot-render-free-ready-final\\political-shorts-bot\\output\\videos\\pol_1796124697073.mp4",
+    "thumbnailPath": "C:\\Users\\kaush\\Downloads\\political-shorts-bot-render-free-ready-final\\political-shorts-bot\\output\\thumbnails\\pol_1796124697073.jpg",
+    "status": "published",
+    "platforms": {
+      "youtube": {
+        "platform": "youtube",
+        "videoId": "tPA_HGIlKpw",
+        "url": "https://youtube.com/shorts/tPA_HGIlKpw"
+      },
+      "facebook": null,
+      "instagram": null
+    },
+    "error": null,
+    "createdAt": "2026-12-01T11:32:56.952Z",
+    "updatedAt": "2026-12-01T11:33:07.681Z",
+    "publishErrors": [
+      {
+        "platform": "facebook",
+        "message": "Facebook upload failed: Error validating access token: Session has expired on Tuesday, 01-Dec-26 03:00:00 PST. The current time is Tuesday, 01-Dec-26 03:33:01 PST."
+      },
+      {
+        "platform": "instagram",
+        "message": "Instagram container failed: Error validating access token: Session has expired on Tuesday, 01-Dec-26 03:00:00 PST. The current time is Tuesday, 01-Dec-26 03:33:06 PST."
+      }
+    ],
+    "publishedAt": "2026-12-01T11:33:07.679Z"
+  }
+]
